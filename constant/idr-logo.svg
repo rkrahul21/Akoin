@@ -1,0 +1,20 @@
+<svg width="200" height="220" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+
+    <!-- Outer Shield -->
+
+    <path d="M128 16 L224 64 L224 128 C224 188 176 228 128 248 C80 228 32 188 32 128 L32 64 Z"
+        fill="#ff6a00" />
+
+    <!-- Inner Shield -->
+
+    <path d="M128 36 L204 74 L204 128 C204 176 168 208 128 226 C88 208 52 176 52 128 L52 74 Z"
+        fill="#ffffff" />
+
+    <!-- Inner panels -->
+
+    <polygon points="128,60 178,90 128,120" fill="#ff6a00" />
+    <polygon points="128,60 78,90 128,120" fill="#111111" />
+    <polygon points="78,90 128,120 128,180 78,150" fill="#111111" />
+    <polygon points="178,90 128,120 128,180 178,150" fill="#ff6a00" />
+
+</svg>

@@ -1,0 +1,29 @@
+<svg width="720" height="220" viewBox="0 0 720 220" xmlns="http://www.w3.org/2000/svg">
+
+    <!-- Icon -->
+
+    <g transform="translate(30,10) scale(0.8)">
+
+        <path d="M128 16 L224 64 L224 128 C224 188 176 228 128 248 C80 228 32 188 32 128 L32 64 Z"
+            fill="#ff6a00" />
+
+        <path d="M128 36 L204 74 L204 128 C204 176 168 208 128 226 C88 208 52 176 52 128 L52 74 Z"
+            fill="#ffffff" />
+
+        <polygon points="128,60 178,90 128,120" fill="#ff6a00" />
+        <polygon points="128,60 78,90 128,120" fill="#111111" />
+        <polygon points="78,90 128,120 128,180 78,150" fill="#111111" />
+        <polygon points="178,90 128,120 128,180 178,150" fill="#ff6a00" />
+
+    </g>
+
+    <!-- Text -->
+
+    <text x="250" y="120"
+        font-family="Helvetica, Arial, sans-serif"
+        font-size="42"
+        font-weight="600"
+        fill="#ffffff">
+        Institute of Digital Risk </text>
+
+</svg>
